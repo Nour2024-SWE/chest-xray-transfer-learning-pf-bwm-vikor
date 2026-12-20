@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.DS_Store
+data/*
+!data/README.md
+outputs/*
+!outputs/.gitkeep
+*.h5
+*.keras
